@@ -60,3 +60,18 @@ The build produces a static web app at `dist/index.html` and the self-contained 
 | `src/main.ts`, `src/icons.ts`, `src/style.css` | Player actions, workshop, journal and interface |
 | `public/art/`, `vendor/` | Game art and the bundled PixiJS 7.4.3 runtime with its MIT license |
 | `tests/`, `scripts/portable.mjs` | Math and browser tests, and the standalone HTML packager |
+
+## Sponsor
+
+[![Become a Sponsor](https://img.shields.io/badge/Sponsor%20Me-%F0%9F%92%96-red?style=flat-square)](https://github.com/sponsors/cinprens)
+
+If you enjoy exploring PRIME, you can support its development through [GitHub Sponsors](https://github.com/sponsors/cinprens).
+
+| Tier | Contribution |
+| --- | --- |
+| ![PORING](https://github.com/user-attachments/assets/535df144-2c45-4e66-9f40-be56fbc377c7) *Poring Tier* | **$1/month** |
+| ![DROPS](https://github.com/user-attachments/assets/229ef95e-ccb8-437b-9f25-85efb8789402) **Drops Tier** | **$3/month** |
+| ![POPORING](https://github.com/user-attachments/assets/c4d6314d-f442-4579-86ce-a1f8205c482b) ***Poporing Tier*** | **$7/month** |
+| ![ANGELING](https://github.com/user-attachments/assets/4fbf4c0e-47c9-47f1-8c0c-888cd8bf19b4) **Angeling** | **$50 one-time** |
+| ![GHOSTRING](https://github.com/user-attachments/assets/c72e672a-a499-4e0a-bb6b-2ec6e6756091) **Ghostring** | **$100 one-time** |
+| ![DEVILING](https://github.com/user-attachments/assets/aa92be65-794f-445a-9c77-08adc14e2229) **Deviling** | **$250 one-time** |
